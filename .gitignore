@@ -1,0 +1,6 @@
+.venv/
+test_out/
+__pycache__/
+android/build/
+dist/*.idsig
+android/debug.keystore
