@@ -3,18 +3,20 @@
 Nachbau des Reels von robo.fox: Du zeichnest mit dem Zeigefinger ein Fenster in die Luft.
 Im Fenster läuft ein Foto deines leeren Zimmers. Dort verschwindest du.
 
+**Download:** [APK in den Releases](../../releases/latest) (`finger-window.apk`)
+
 Zwei Versionen in einem Repo:
 
 | Wo | Was |
 | --- | --- |
 | `app/` | Web-App mit Kamera + MediaPipe Hand-Tracking (Grundlage der Android-App) |
 | `android/` | Android-Hülle (WebView + lokaler Asset-Server + Kamera-Rechte) |
-| `dist/finger-window.apk` | fertige Android-App zum Installieren (Android 7+), entsteht mit dem Build-Skript (nicht im Git, ~12 MB) |
+| `dist/finger-window.apk` | fertige Android-App zum Installieren (Android 7+) |
 | `window_effect.py` | Desktop-Version mit Python, OpenCV und MediaPipe |
 
 ## Android-App installieren
 
-1. `dist/finger-window.apk` auf das Handy kopieren (oder per USB/Download-Link).
+1. APK von der Release-Seite herunterladen (oder `dist/finger-window.apk`).
 2. APK öffnen, Installation aus unbekannten Quellen erlauben.
 3. Beim ersten Start Kamerazugriff erlauben.
 
