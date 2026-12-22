@@ -31,9 +31,11 @@ jobs:
           fi
           ls "$SDK/platforms" "$SDK/build-tools" || true
       - name: Fetch MediaPipe web libs
-        run: ./scripts/fetch-libs.sh
+        run: bash scripts/fetch-libs.sh
       - name: Build APK
-        run: ANDROID_SDK_ROOT="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}" ./android/build.sh
+        run: bash android/build.sh
+        env:
+          ANDROID_SDK_ROOT: ${{ env.ANDROID_SDK_ROOT || env.ANDROID_HOME }}
       - name: Attach APK to release
         uses: softprops/action-gh-release@v2
         with:
